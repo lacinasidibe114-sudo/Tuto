@@ -1,1 +1,0 @@
-/home/sidibe/Tuto/src/robot_description/launch/gazebo_3d.launch.py
